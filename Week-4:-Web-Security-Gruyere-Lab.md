@@ -4,10 +4,7 @@ Now attempt to do as many of the Gruyere activities as you can (at least 10)! Ha
 - A screenshot of every step you take to complete it
 - Make sure to include a description with the screenshots so that I can understand what you did. 
 - A screenshot of the result of your “attack.”
-### Answers to the following questions:
-- Look at the [OWASP Top 10](https://owasp.org/Top10/2025/) site; what categories would the vulnerabilities you found fit into, if any?
-- What kind of impact could this vulnerability have?
-- How would you fix this vulnerability?
+
 
 ### Challenge 1 File Upload XSS
 - created HTML file: 
