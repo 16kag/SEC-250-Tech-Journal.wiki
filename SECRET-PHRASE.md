@@ -7,3 +7,4 @@ week 6: cameras
 week 7: brand
 week 8: new
 week 9: brand
+week 10: or
