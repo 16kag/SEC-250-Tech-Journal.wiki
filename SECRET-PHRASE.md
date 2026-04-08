@@ -6,6 +6,6 @@ week 5: printers
 week 6: cameras
 week 7: brand
 week 8: new
-week 9: brand
+week 9: users
 week 10: or
 week 11: accounts
